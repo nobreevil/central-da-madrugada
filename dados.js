@@ -1,5 +1,35 @@
 // Um bloco por vídeo. Para pôr um vídeo novo: copie um bloco, troque os textos e coloque os arquivos em videos/ e capas/.
 const VIDEOS = [
+{ id: 'a-visita', nome: 'A Visita', dur: 51, video: 'videos/a-visita.mp4', capa: 'capas/a-visita.jpg',
+  youtube: {
+    titulo: 'Sua mãe está na porta. Mas ela está DORMINDO lá em cima 😨 #shorts #terror',
+    descricao: `Ela tem a voz da sua mãe. Ela tem o rosto da sua mãe. E ela quer entrar.
+
+Se isso acontecer, siga 3 regras:
+1. Não abra.
+2. Ela vai saber coisas que só a sua mãe sabe. Não responda.
+3. Se ela parar de piscar, ela já viu você.
+
+Você abriria a porta? Conta nos comentários 👇
+
+Inscreva-se para receber o próximo protocolo da madrugada.
+
+História original em animação 3D.
+
+#terror #shorts #historiasdeterror`,
+    tags: 'terror, historias de terror, regras de terror, a visita, minha mãe na porta, olho mágico, não abra a porta, mimic, vale da estranheza, uncanny valley, medo do desconhecido, terror 3d, animação de terror, creepypasta, creepypasta brasil, historia assustadora, medo, shorts de terror, manual da madrugada'
+  },
+  tiktok: `Sua mãe está na porta. Mas ela está dormindo lá em cima… 😨 Você abriria? 👇
+
+#terror #historiasdeterror #creepypasta #valedaestranheza #medo`,
+  instagram: `Sua mãe está na porta. Mas ela está dormindo lá em cima. 🚪
+
+Ela sabe o seu nome. Ela sabe do que você tem medo. E parou de piscar.
+
+Quem é a sua mãe: a da porta ou a da cama? 👇
+Manda para quem mora com a mãe.
+
+#terror #historiasdeterror #creepypasta #animacao3d #reelsbrasil` },
 { id: 'leito-9', nome: 'Leito 9', dur: 45, video: 'videos/leito-9.mp4', capa: 'capas/leito-9.jpg',
   youtube: {
     titulo: 'NUNCA dê água para o morto do leito 9 😰 #shorts #terror',
