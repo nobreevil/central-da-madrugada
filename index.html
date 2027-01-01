@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Central da Madrugada</title>
+<meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.json">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Madrugada"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="theme-color" content="#0b0f0e">
+<link rel="apple-touch-icon" href="icone.png"><link rel="icon" href="icone.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Special+Elite&display=swap">
+<style>
+:root{--bg:#0b0f0e;--sup:#171d1b;--lin:#2b3431;--ink:#e9ede6;--dim:#a3aea8;--red:#d6261a}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:16px/1.5 'Be Vietnam Pro',system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+main{max-width:1000px;margin:auto;padding:16px 16px 48px}
+h1,h2{font:400 32px/1.1 'Special Elite','Courier New',monospace;margin:0;text-wrap:balance}
+p{margin:0}.dim{color:var(--dim);font-size:14px}
+button,summary{font:inherit;font-weight:600;line-height:1.2;color:inherit;border:0;border-radius:12px;min-height:48px;padding:0 16px;background:var(--sup);cursor:pointer;touch-action:manipulation}
+button:active{filter:brightness(1.3)}:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+button.r{background:var(--red);color:#fff}button:disabled{opacity:.75}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header{display:flex;align-items:end;justify-content:space-between;gap:12px;padding:12px 0 20px}
+#grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 14px}
+#grade a{color:inherit;text-decoration:none;border-radius:14px}
+#grade img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;display:block;background:var(--sup)}
+#grade b{display:block;margin:10px 0 2px;font-size:17px}
+details{margin-top:32px;background:var(--sup);border-radius:14px}summary{display:flex;align-items:center;gap:10px;list-style:none;background:none}summary::-webkit-details-marker{display:none}
+details ol{margin:0;padding:4px 20px 8px 38px}details li{margin-bottom:10px}details button{background:var(--lin);margin:0 0 8px 16px}
+#volta{background:none;padding:0 12px 0 0;display:flex;align-items:center;gap:6px;margin-bottom:8px}
+#det{display:grid;gap:24px}
+#pal{position:relative;border-radius:16px;overflow:hidden;background:#000;width:min(100%,calc(58vh*9/16));margin:auto;align-self:start}
+#pal video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}
+#bx{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 26px}#bx button{display:flex;align-items:center;justify-content:center;gap:8px;position:relative;overflow:hidden;min-height:54px}
+#bx i{position:absolute;inset:auto auto 0 0;height:4px;width:0;background:#fff}
+#redes{display:grid;grid-template-columns:repeat(3,1fr);background:var(--sup);border-radius:14px;padding:4px}
+#redes button{background:none;padding:0 4px;font-size:15px;color:var(--dim);border-radius:10px;min-height:44px}#redes [aria-selected=true]{background:var(--ink);color:#111}
+.campo{border-bottom:1px solid var(--lin);padding:18px 0}.campo div{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.campo button{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px}.campo p{white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
+.ok{background:#e9ede6!important;color:#111!important}
+label{display:flex;gap:12px;align-items:center;padding:18px 0;font-weight:600;cursor:pointer}input{width:26px;height:26px;accent-color:var(--red);margin:0;flex:none}
+#av{position:fixed;left:16px;right:16px;bottom:20px;margin:auto;max-width:420px;background:var(--ink);color:#111;padding:14px 18px;border-radius:12px;font-weight:600;text-align:center;visibility:hidden;opacity:0;transition:opacity .2s}#av.on{visibility:visible;opacity:1}
+[hidden]{display:none!important}
+@media(min-width:760px){#det{grid-template-columns:320px 1fr;gap:40px}#pal{width:100%}#grade{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<main id="lista"><header><div><h1>Central da Madrugada</h1><p class="dim" id="conta"></p></div></header>
+<div id="grade"></div>
+<details><summary><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Pôr na tela inicial do iPhone</summary>
+<div id="gh"><ol><li>Abra esta página no <b>Safari</b>.</li><li>Toque em <b>Compartilhar</b> (quadrado com a seta).</li><li>Toque em <b>Adicionar à Tela de Início</b>. O ícone do monstro já vem pronto.</li></ol></div>
+<button id="clink" style="margin-bottom:18px">Copiar link</button></details></main>
+<main id="tela" hidden><button id="volta"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Vídeos</button>
+<div id="det"><div id="pal"><video id="v" controls playsinline preload="metadata"></video></div>
+<section><h2 id="nome"></h2>
+<div id="bx"><button class="r" id="bv"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-5l5 5 5-5M5 20h14"/></svg><span>Baixar vídeo</span><i></i></button><button id="bc"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-5l5 5 5-5M5 20h14"/></svg><span>Baixar capa</span><i></i></button></div>
+<div id="redes" role="tablist"></div><div id="campos"></div>
+<label><input type="checkbox" id="post"><span id="lpost"></span></label></section></div></main>
+<div id="av" role="status"></div>
+<script src="dados.js"></script>
+<script>{
+const $=i=>document.getElementById(i), REDES={youtube:'YouTube',tiktok:'TikTok',instagram:'Instagram'};
+const CP='<svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 011-1h10"/></svg>';
+const le=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}, gr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+let postado=le('postado',{}), rede=le('rede','youtube'), atual=null, tm; if(!REDES[rede]) rede='youtube';
+const aviso=t=>{$('av').textContent=t;$('av').className='on';clearTimeout(tm);tm=setTimeout(()=>$('av').className='',2600)};
+async function copiar(t){try{await navigator.clipboard.writeText(t);return true}catch{}
+ const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;top:0;opacity:0;font-size:16px';document.body.append(a);a.select();a.setSelectionRange(0,t.length);let ok=false;try{ok=document.execCommand('copy')}catch{}a.remove();return ok}
+// salvar: folha de compartilhar do iPhone, ou download comum
+const guard={};
+async function pega(u,pr){if(guard[u])return guard[u];const r=await fetch(u);if(!r.ok)throw Error(r.status);const tot=+r.headers.get('content-length')||0,pt=[];let n=0;
+ if(r.body){const l=r.body.getReader();for(let c;!(c=await l.read()).done;){pt.push(c.value);n+=c.value.length;pr(n,tot)}}else pt.push(await r.arrayBuffer());
+ return guard[u]=new Blob(pt,{type:u.endsWith('mp4')?'video/mp4':u.endsWith('png')?'image/png':'image/jpeg'})}
+async function salvar(bt,u,nome,txt){const sp=bt.querySelector('span')||bt,ba=bt.querySelector('i');bt.disabled=true;
+ try{const b=await pega(u,(n,t)=>{sp.textContent=t?Math.round(n/t*100)+'%':(n/1e6).toFixed(1)+' MB';if(ba&&t)ba.style.width=n/t*100+'%'});
+  {const f=new File([b],nome,{type:b.type});if(navigator.canShare?.({files:[f]})&&/iP|Android/.test(navigator.userAgent)){
+    try{await navigator.share({files:[f]})}catch(e){if(e.name==='NotAllowedError'){sp.textContent='Toque para salvar';return}if(e.name!=='AbortError')throw e}}
+   else{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=nome;a.click()}}
+  sp.textContent=txt}
+ catch(e){sp.textContent=txt;aviso('Não baixou. Confira a internet e toque de novo.')}
+ finally{bt.disabled=false;if(ba)ba.style.width=0}}
+function falta(v){const f=Object.keys(REDES).filter(r=>!postado[v.id+':'+r]).map(r=>REDES[r]);return f.length===3?'Ainda não postado':f.length?'Falta: '+f.join(', '):'Postado em tudo'}
+function lista(){$('conta').textContent=VIDEOS.length+(VIDEOS.length===1?' vídeo pronto':' vídeos prontos')+' para postar';
+ $('grade').innerHTML=VIDEOS.map(v=>`<a href="#${v.id}"><img src="${v.capa}" alt="Capa de ${v.nome}"><b>${v.nome}</b><span class="dim">${falta(v)}</span></a>`).join('')}
+function campos(){const v=atual,x=v[rede];$('redes').innerHTML=Object.entries(REDES).map(([k,n])=>`<button role="tab" id="r-${k}" aria-selected="${k===rede}">${n}</button>`).join('');
+ const c=rede==='youtube'?[['Título',x.titulo],['Descrição',x.descricao],['Tags',x.tags]]:[['Legenda',x]];
+ $('campos').replaceChildren(...c.map(([n,t])=>{const d=document.createElement('div');d.className='campo';d.innerHTML=`<div><b>${n}</b><button aria-label="Copiar ${n.toLowerCase()}">${CP}<span>Copiar</span></button></div><p></p>`;d.querySelector('p').textContent=t;
+  const b=d.querySelector('button');b.onclick=async()=>{const ok=await copiar(t);if(!ok)return aviso('Segure o texto para copiar.');b.classList.add('ok');b.lastChild.textContent='Copiado';setTimeout(()=>{b.classList.remove('ok');b.lastChild.textContent='Copiar'},1800)};return d}));
+ $('post').checked=!!postado[v.id+':'+rede];$('lpost').textContent='Já postei no '+REDES[rede]}
+function rota(){const v=VIDEOS.find(v=>v.id===location.hash.slice(1));$('lista').hidden=!!v;$('tela').hidden=!v;const p=$('v');p.pause();
+ if(v){atual=v;$('nome').textContent=v.nome;p.onerror=async()=>{p.onerror=null;try{p.src=URL.createObjectURL(await pega(v.video,()=>{}))}catch{aviso('O vídeo não abriu. Confira a internet.')}};p.poster=v.capa;p.src=v.video;$('bv').querySelector('span').textContent='Baixar vídeo';campos()}else{p.onerror=null;p.removeAttribute('src');p.load();lista()}scrollTo(0,0)}
+$('redes').onclick=e=>{const b=e.target.closest('button');if(b){rede=b.id.slice(2);gr('rede',rede);campos()}};
+$('post').onchange=e=>{postado[atual.id+':'+rede]=e.target.checked;gr('postado',postado)};
+$('bv').onclick=()=>salvar($('bv'),atual.video,atual.id+'.mp4','Baixar vídeo');$('bc').onclick=()=>salvar($('bc'),atual.capa,atual.id+'-capa.jpg','Baixar capa');
+$('volta').onclick=()=>{location.hash='';rota()};
+$('clink').onclick=async()=>aviso(await copiar(location.href.split('#')[0])?'Link copiado. Abra no Safari.':'Não deu para copiar.');
+addEventListener('hashchange',rota);rota();
+}</script></body></html>
