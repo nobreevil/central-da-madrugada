@@ -1,5 +1,35 @@
 // Um bloco por vídeo. Para pôr um vídeo novo: copie um bloco, troque os textos e coloque os arquivos em videos/ e capas/.
 const VIDEOS = [
+{ id: 'nao-encoste', nome: 'Não Encoste na Tela', dur: 43, video: 'videos/nao-encoste.mp4', capa: 'capas/nao-encoste.jpg',
+  youtube: {
+    titulo: 'NÃO encoste na tela enquanto assiste. Ela SENTE 😰 #shorts #terror',
+    descricao: `Esta fita foi achada numa casa vazia. Quem assistiu até o fim nunca foi encontrado.
+
+Se você der play, siga 3 regras:
+1. Não pisque. Ela só anda quando você pisca.
+2. Não olhe para o rosto. Ele gira quando ela percebe você.
+3. Se ela levantar a mão, tire o dedo da tela.
+
+Seu dedo estava na tela? Conta nos comentários 👇
+
+Inscreva-se para receber o próximo protocolo da madrugada.
+
+História original em animação 3D.
+
+#terror #shorts #historiasdeterror`,
+    tags: 'terror, historias de terror, regras de terror, não encoste na tela, fita amaldiçoada, fita vhs, found footage, analog horror, vale da estranheza, uncanny valley, medo do desconhecido, terror 3d, animação de terror, creepypasta, creepypasta brasil, historia assustadora, medo, shorts de terror, manual da madrugada'
+  },
+  tiktok: `NÃO encoste na tela enquanto assiste. Ela sente. 😰 Seu dedo estava na tela? 👇
+
+#terror #historiasdeterror #creepypasta #analoghorror #medo`,
+  instagram: `Não encoste na tela. Ela sente. 📼
+
+Essa fita foi achada numa casa vazia. Ela só anda quando você pisca.
+
+Onde estava o seu dedo quando ela bateu? 👇
+Manda para alguém assistir sozinho, no escuro.
+
+#terror #historiasdeterror #creepypasta #animacao3d #reelsbrasil` },
 { id: 'a-visita', nome: 'A Visita', dur: 51, video: 'videos/a-visita.mp4', capa: 'capas/a-visita.jpg',
   youtube: {
     titulo: 'Sua mãe está na porta. Mas ela está DORMINDO lá em cima 😨 #shorts #terror',
